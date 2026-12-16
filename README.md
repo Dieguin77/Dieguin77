@@ -48,7 +48,7 @@ Um quadro Kanban de tarefas que fiz a partir de um desafio técnico. Tem login c
 Para testar, entre com `admin@demo.com` e a senha `demo12345`. [Ver o código](https://github.com/Dieguin77/everlabs-fullstack)
 
 ### [UMADGOV 2026](https://umadgov.com.br)
-O site de venda das camisas do evento UMADGOV 2026, que está em uso. A pessoa faz o pedido e paga por PIX (o QR Code é gerado no próprio navegador) ou por cartão, e a organização acompanha tudo num painel administrativo. Fiz com React, Vite e Supabase. [Ver o código](https://github.com/Dieguin77/umadgov-2026)
+Site do evento UMADGOV 2026. Na fase de vendas, teve venda de camisas por PIX (o QR Code era gerado no próprio navegador) e por cartão, com um painel administrativo para a organização. As vendas foram encerradas e hoje o site apresenta a próxima edição e a galeria de 2026. Fiz com React, Vite e Supabase, e o código das vendas fica no histórico do repositório. [Ver o código](https://github.com/Dieguin77/umadgov-2026)
 
 ### [Sistema Lista de Tarefas](https://sistema-tarefas-app.fly.dev/)
 Um sistema simples de tarefas com API REST própria em Node.js e Express e banco SQLite. Dá para cadastrar, editar, excluir e mudar a ordem das tarefas arrastando. Publiquei no Fly.io usando Docker. [Ver o código](https://github.com/Dieguin77/sistema-lista-tarefas)
@@ -56,7 +56,7 @@ Um sistema simples de tarefas com API REST própria em Node.js e Express e banco
 ### [Tocando Pra Valer](https://tocando-pra-valer3-0.vercel.app)
 Uma plataforma gratuita para músicos, com cifras, afinador pelo microfone, metrônomo e piano virtual. Feita com React, Vite e Tailwind CSS. [Ver o código](https://github.com/Dieguin77/tocando-pra-valer-3)
 
-### [Site do Gladston Freire](https://gladstonfreire.com.br)
+### [Site do Gladston Freire](https://github.com/Dieguin77/gladston-freire)
 Site de um cliente, que é ministro, escritor e advogado. Tem blog, agenda de convites e um painel para ele organizar os pedidos de agenda. Usei HTML, CSS, JavaScript, Sanity e Supabase. [Ver o código](https://github.com/Dieguin77/gladston-freire)
 
 ### [Meu portfólio](https://diegodev.dev.br/)
