@@ -103,9 +103,8 @@ Onde apresento meus serviços e projetos. O formulário de contato monta a mensa
 <img src="https://img.shields.io/badge/Sanity.io-F03E2F?style=for-the-badge&logo=sanity&logoColor=white" alt="Sanity.io">
 </p>
 
-### Testes e qualidade
+### Qualidade
 <p>
-<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest">
 <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint">
 </p>
 
@@ -146,7 +145,7 @@ Na faculdade também programei em C e Python.
 
 ## O que estou estudando agora
 
-Estou reforçando a base de JavaScript e TypeScript, estudando React com mais calma e aprendendo a escrever testes com Vitest. Também estou me preparando para a certificação AWS Certified AI Practitioner pela Escola da Nuvem e melhorando meu inglês.
+Estou reforçando a base de JavaScript e TypeScript, estudando React com mais calma e melhorando meu inglês.
 
 ---
 
